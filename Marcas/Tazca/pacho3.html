@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="es" data-bs-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>La Carta | La Tazca de Pacho</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700;800&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+
+  <style>
+    /* Detalles simples en dorado y verde Navidad */
+    .navbar-pacho {
+      border-bottom: 2px solid #f5c518;
+    }
+    .page-header-pacho {
+      border-bottom: 1px solid #12a159;
+    }
+    .badge-dorado {
+      background-color: #f5c518;
+      color: #050606;
+    }
+    .badge-verde {
+      background-color: #12a159;
+      color: #ffffff;
+      border: 1px solid #f5c518;
+    }
+    .footer-pacho {
+      border-top: 2px solid #12a159;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <nav class="navbar navbar-expand-lg navbar-dark navbar-pacho sticky-top py-3">
+    <div class="container">
+      <a class="navbar-brand fs-4 d-flex align-items-center gap-2" href="index.html">
+        <i class="bi bi-tree-fill text-emerald-bright"></i>
+        <span>La Tazca de Pacho</span>
+        <i class="bi bi-stars text-gold fs-6"></i>
+      </a>
+      <button class="navbar-toggler border-gold" type="button" data-bs-toggle="collapse" data-bs-target="#navbarPacho" aria-controls="navbarPacho" aria-expanded="false" aria-label="Abrir menú">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarPacho">
+        <ul class="navbar-nav ms-auto align-items-lg-center gap-lg-2">
+          <li class="nav-item"><a class="nav-link" href="index.html">Inicio</a></li>
+          <li class="nav-item"><a class="nav-link" href="local.html">El Garito</a></li>
+          <li class="nav-item"><a class="nav-link active" href="carta.html">La Carta</a></li>
+          <li class="nav-item"><a class="nav-link" href="nochevieja.html">Nochevieja</a></li>
+          <li class="nav-item"><a class="nav-link" href="reservas.html">Ubicación y Reservas</a></li>
+          <li class="nav-item ms-lg-2 mt-2 mt-lg-0">
+            <a class="btn btn-gold btn-sm px-3 py-2 rounded-pill fw-semibold" href="reservas.html">
+              <i class="bi bi-ticket-perforated-fill me-1"></i> ¡Pilla tu entrada!
+            </a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- CABECERA -->
+  <header class="page-header-pacho text-center">
+    <div class="container">
+      <span class="badge badge-verde px-3 py-2 rounded-pill mb-2">
+        <i class="bi bi-cup-straw text-gold me-1"></i> Carta Especial de Diciembre
+      </span>
+      <h1 class="display-5 fw-bold">
+        Nuestra Carta de <span class="text-gold">Navidad</span> y <span class="text-emerald-bright">Copas</span>
+      </h1>
+      <p class="lead text-soft mb-0">Tragos verdes de autor, birras heladas y raciones para aguantar hasta el amanecer.</p>
+    </div>
+  </header>
+
+  <!-- CARTA -->
+  <section class="py-5 bg-negro-1">
+    <div class="container">
+      <ul class="nav nav-pills nav-pills-pacho justify-content-center gap-2 mb-5" id="pills-tab" role="tablist">
+        <li class="nav-item" role="presentation">
+          <button class="nav-link active px-4 py-2 rounded-pill" id="tab-cocteles" data-bs-toggle="pill" data-bs-target="#panel-cocteles" type="button" role="tab">
+            <i class="bi bi-stars text-gold me-1"></i> Cócteles Navideños
+          </button>
+        </li>
+        <li class="nav-item" role="presentation">
+          <button class="nav-link px-4 py-2 rounded-pill" id="tab-copas" data-bs-toggle="pill" data-bs-target="#panel-copas" type="button" role="tab">
+            <i class="bi bi-cup-straw text-emerald-bright me-1"></i> Copas y Cervezas
+          </button>
+        </li>
+        <li class="nav-item" role="presentation">
+          <button class="nav-link px-4 py-2 rounded-pill" id="tab-picoteo" data-bs-toggle="pill" data-bs-target="#panel-picoteo" type="button" role="tab">
+            <i class="bi bi-egg-fried text-gold me-1"></i> Raciones de Pacho
+          </button>
+        </li>
+      </ul>
+
+      <div class="tab-content" id="pills-tabContent">
+        <!-- CÓCTELES -->
+        <div class="tab-pane show active" id="panel-cocteles" role="tabpanel">
+          <div class="row g-4 justify-content-center">
+            <div class="col-md-6">
+              <div class="card card-vip-pacho border border-2 border-gold rounded-4 overflow-hidden h-100">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSW-PaCphf7j1uKu53KjwdpSL6VZpGxrMkU00JYiwfx_g&s=10" class="card-img-top object-fit-cover border-bottom border-gold" style="height: 220px;" alt="Cóctel navideño verde El Abeto de Pacho">
+                <div class="card-body p-4 d-flex flex-column">
+                  <div class="d-flex justify-content-between align-items-start mb-2">
+                    <h3 class="h5 fw-bold text-gold mb-0">El Abeto de Pacho</h3>
+                    <span class="badge badge-dorado fs-6 fw-semibold">9,50 €</span>
+                  </div>
+                  <span class="badge badge-verde align-self-start rounded-pill mb-3">
+                    <i class="bi bi-star-fill text-gold me-1"></i> Estrella de la casa
+                  </span>
+                  <p class="text-soft mb-0">Ginebra botánica, licor de manzana verde, zumo de lima, sirope de romero y ramita de pino aromática.</p>
+                </div>
+              </div>
+            </div>
+
+            <div class="col-md-6">
+              <div class="card card-pacho border border-emerald rounded-4 overflow-hidden h-100">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSG92Se-jSBIbyDm2BeFYrM6cD0PaHa05Of_FcRLni2Og&s=10" class="card-img-top object-fit-cover border-bottom border-emerald" style="height: 220px;" alt="Cóctel verde Esmeralda Sour con destellos dorados">
+                <div class="card-body p-4 d-flex flex-column">
+                  <div class="d-flex justify-content-between align-items-start mb-2">
+                    <h3 class="h5 fw-bold text-emerald-bright mb-0">Esmeralda Sour</h3>
+                    <span class="badge badge-verde fs-6">9,00 €</span>
+                  </div>
+                  <p class="text-soft mb-0">Ron blanco, kiwi machacado, limón fresco, menta y espuma suave con destellos dorados.</p>
+                </div>
+              </div>
+            </div>
+
+            <div class="col-md-6">
+              <div class="card card-pacho border border-emerald rounded-4 overflow-hidden h-100">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQph6jiAbwqCZCUSmBpSsW_LjuUHbutMJN0z3R34nBTVg&s=10" class="card-img-top object-fit-cover border-bottom border-emerald" style="height: 220px;" alt="Cóctel sin alcohol Brindis del Bosque">
+                <div class="card-body p-4 d-flex flex-column">
+                  <div class="d-flex justify-content-between align-items-start mb-2">
+                    <h3 class="h5 fw-bold text-gold-light mb-0">Brindis del Bosque (0,0%)</h3>
+                    <span class="badge badge-dorado fs-6 fw-semibold">6,50 €</span>
+                  </div>
+                  <span class="badge badge-verde align-self-start rounded-pill mb-3">Sin alcohol</span>
+                  <p class="text-soft mb-0">Mosto espumoso de uva blanca, hierbabuena, pepino, tónica de flor de saúco y arándanos.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- COPAS -->
+        <div class="tab-pane" id="panel-copas" role="tabpanel">
+          <div class="row g-4">
+            <div class="col-md-6">
+              <div class="card card-pacho border border-emerald rounded-4 p-4 h-100">
+                <h3 class="h5 fw-bold text-gold mb-3"><i class="bi bi-droplet-half text-emerald-bright me-2"></i>Cervezas y Vinos</h3>
+                <ul class="list-group list-group-flush">
+                  <li class="list-group-item bg-transparent d-flex justify-content-between px-0 border-secondary">
+                    <span>Caña doble de barril bien fría</span><strong class="text-emerald-bright">3,20 €</strong>
+                  </li>
+                  <li class="list-group-item bg-transparent d-flex justify-content-between px-0 border-secondary">
+                    <span>IPA Artesana «Pino Verde»</span><strong class="text-emerald-bright">4,80 €</strong>
+                  </li>
+                  <li class="list-group-item bg-transparent d-flex justify-content-between px-0 border-secondary">
+                    <span>Copa de Rioja Crianza / Verdejo</span><strong class="text-emerald-bright">3,80 €</strong>
+                  </li>
+                  <li class="list-group-item bg-transparent d-flex justify-content-between px-0 border-0">
+                    <span>Copa de Cava Brut Reserva</span><strong class="text-emerald-bright">4,50 €</strong>
+                  </li>
+                </ul>
+              </div>
+            </div>
+
+            <div class="col-md-6">
+              <div class="card card-vip-pacho border border-2 border-gold rounded-4 p-4 h-100">
+                <h3 class="h5 fw-bold text-emerald-bright mb-3"><i class="bi bi-stars text-gold me-2"></i>Combinados (Primeras Marcas)</h3>
+                <ul class="list-group list-group-flush">
+                  <li class="list-group-item bg-transparent d-flex justify-content-between px-0 border-secondary">
+                    <span>Copa estándar (Ron, Ginebra, Whisky, Vodka)</span><strong class="text-gold">8,00 €</strong>
+                  </li>
+                  <li class="list-group-item bg-transparent d-flex justify-content-between px-0 border-secondary">
+                    <span>Copa Premium + Botánicos</span><strong class="text-gold">10,50 €</strong>
+                  </li>
+                  <li class="list-group-item bg-transparent d-flex justify-content-between px-0 border-secondary">
+                    <span>Chupito navideño de crema / hierbas</span><strong class="text-gold">3,00 €</strong>
+                  </li>
+                  <li class="list-group-item bg-transparent d-flex justify-content-between px-0 border-0">
+                    <span>Refrescos y tónicas</span><strong class="text-gold">3,00 €</strong>
+                  </li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- RACIONES -->
+        <div class="tab-pane" id="panel-picoteo" role="tabpanel">
+          <div class="row g-4 justify-content-center">
+            <div class="col-md-6">
+              <div class="card card-vip-pacho border border-2 border-gold rounded-4 overflow-hidden h-100">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ-oFXcw9UDDIbmlTLoPaMo31CnSZlNoir9OJCwia4YQQ&s=10" class="card-img-top object-fit-cover border-bottom border-gold" style="height: 220px;" alt="Tabla Ibérica de Fin de Año">
+                <div class="card-body p-4 d-flex flex-column">
+                  <div class="d-flex justify-content-between align-items-start mb-2">
+                    <h3 class="h5 fw-bold text-gold mb-0">Tabla Ibérica de Fin de Año</h3>
+                    <span class="badge badge-dorado fs-6 fw-semibold">18,00 €</span>
+                  </div>
+                  <p class="text-soft mb-0">Jamón ibérico de cebo, lomo embuchado, queso curado en aceite y picos camperos.</p>
+                </div>
+              </div>
+            </div>
+
+            <div class="col-md-6">
+              <div class="card card-pacho border border-emerald rounded-4 overflow-hidden h-100">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRxFxcB3EEemp-9rUphncTNfYbF2zLcXYkdysX79RWJQBFn2kn43oySVMI&s=10" class="card-img-top object-fit-cover border-bottom border-emerald" style="height: 220px;" alt="Patatas bravas de la Tazca">
+                <div class="card-body p-4 d-flex flex-column">
+                  <div class="d-flex justify-content-between align-items-start mb-2">
+                    <h3 class="h5 fw-bold text-emerald-bright mb-0">Bravas de la Tazca</h3>
+                    <span class="badge badge-verde fs-6">8,50 €</span>
+                  </div>
+                  <p class="text-soft mb-0">Patata agria en dos cocciones con nuestra salsa brava secreta ligeramente ahumada.</p>
+                </div>
+              </div>
+            </div>
+
+            <div class="col-md-6">
+              <div class="card card-pacho border border-emerald rounded-4 overflow-hidden h-100">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQwZuxAWDGwFo-zFBRFqt2ggtZeUTs5GqgBFXk821me5LgjvWsy7mGNKYk&s=10" class="card-img-top object-fit-cover border-bottom border-emerald" style="height: 220px;" alt="Croquetas caseras de boletus">
+                <div class="card-body p-4 d-flex flex-column">
+                  <div class="d-flex justify-content-between align-items-start mb-2">
+                    <h3 class="h5 fw-bold text-gold-light mb-0">Croquetas de Boletus</h3>
+                    <span class="badge badge-dorado fs-6 fw-semibold">10,50 €</span>
+                  </div>
+                  <p class="text-soft mb-0">8 unidades caseras súper cremosas con boletus edulis y lascas de parmesano.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="card-vip-pacho border border-2 border-gold rounded-4 p-4 mt-5 d-flex align-items-center justify-content-between flex-wrap gap-3">
+        <div>
+          <i class="bi bi-info-circle-fill text-gold me-2"></i>
+          <strong class="text-gold">Recuerda:</strong> En <span class="text-emerald-bright fw-semibold">Nochevieja</span> tus copas van incluidas según el tipo de entrada que elijas.
+        </div>
+        <a href="reservas.html" class="btn btn-gold btn-sm rounded-pill px-4 py-2 fw-semibold">
+          <i class="bi bi-ticket-perforated-fill me-1"></i> Ver entradas de Nochevieja
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer-pacho py-4">
+    <div class="container">
+      <div class="row gy-3 align-items-center text-center text-md-start">
+        <div class="col-md-6">
+          <h5 class="font-serif text-gold mb-1"><i class="bi bi-tree-fill text-emerald-bright me-1"></i> La Tazca de Pacho</h5>
+          <p class="small mb-0">Calle del Acebo, 14 · <span class="text-emerald-bright">Barrio Centro</span></p>
+        </div>
+        <div class="col-md-6">
+          <div class="d-flex justify-content-center justify-content-md-end gap-3 fs-5">
+            <a href="#" class="text-gold" aria-label="Instagram"><i class="bi bi-instagram"></i></a>
+            <a href="#" class="text-emerald-bright" aria-label="TikTok"><i class="bi bi-tiktok"></i></a>
+            <a href="#" class="text-gold" aria-label="WhatsApp"><i class="bi bi-whatsapp"></i></a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
